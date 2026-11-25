@@ -412,7 +412,8 @@ JavaScript heap out of memory
 FROM node:22-alpine
 WORKDIR /app
 COPY . .
-RUN npm ci --only=production && npm run build
+# tsc is a dev dependency: install everything, build, then drop dev packages
+RUN npm ci && npm run build && npm prune --omit=dev
 CMD ["npm", "start"]
 ```
 

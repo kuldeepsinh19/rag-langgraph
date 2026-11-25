@@ -349,6 +349,12 @@ All configuration is validated at startup with Zod. See `src/common/config.ts` f
 npm run dev        # Auto-restart on file changes
 ```
 
+### Web Frontend
+```bash
+npm run frontend   # http://localhost:8080, talks to the API on :3000
+```
+A dependency-free page for uploading documents and asking questions. See [frontend/README.md](frontend/README.md).
+
 ### Build & Run (Production)
 ```bash
 npm run build

@@ -37,7 +37,12 @@ docker exec -it rag-langgraph-ollama-1 ollama pull llama3.2
 ```
 
 ### 5. Set Environment Variables
-Create `.env` file in project root:
+Copy the template and add your Gemini key (`.env.example` also lists the chunking and retrieval settings):
+```bash
+cp .env.example .env
+```
+
+The main settings:
 ```env
 # Database
 DATABASE_URL=postgres://raguser:ragpass@localhost:5432/ragdb

@@ -80,6 +80,9 @@ npm run gemini:validate
 
 If this project already contains Ollama-generated vectors, clear them before re-ingesting documents. For pgvector, delete existing rows from `chunks`; for Qdrant, recreate the collection. Do not mix Ollama and Gemini embeddings in the same vector store.
 
+> **Shortcut:** once `.env` is in place, `npm run setup` starts the containers, waits for them, initialises
+> the database and validates the Gemini key in one go (steps 2, 3 and the check above).
+
 ### 6. Run Development Server
 ```bash
 npm run dev

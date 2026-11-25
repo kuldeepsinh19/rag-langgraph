@@ -363,8 +363,8 @@ npm start
 
 ### Code Quality
 ```bash
-npm run lint       # ESLint (if configured)
-npm run format     # Prettier (if configured)
+npm run build      # type-check and compile with tsc
+npm test           # unit tests (Vitest)
 ```
 
 ## Troubleshooting

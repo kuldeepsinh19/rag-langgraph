@@ -222,6 +222,7 @@ src/
 │       ├── DocxParser.ts
 │       ├── DocParser.ts
 │       ├── XlsxParser.ts
+│       ├── TxtParser.ts
 │       └── ParserFactory.ts
 
 ├── vectorstore/             # Embedding storage & retrieval

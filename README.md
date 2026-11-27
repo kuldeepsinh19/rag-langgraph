@@ -327,6 +327,10 @@ All configuration is validated at startup with Zod. See `src/common/config.ts` f
 | `INGEST_EMBED_BATCH_SIZE` | 25 | Number of chunks processed per ingestion batch |
 | `MIN_RELEVANCE_SCORE` | 0.5 | Vector search threshold |
 | `TOP_K` | 5 | Default documents to retrieve |
+| `CHUNK_SIZE` | 3000 | Characters per chunk (`.env.example` uses 8000) |
+| `CHUNK_OVERLAP` | 300 | Overlap between chunks; must be less than `CHUNK_SIZE` (`.env.example` uses 800) |
+| `QDRANT_COLLECTION` | rag_chunks | Qdrant collection name |
+| `OLLAMA_EMBED_MODEL` | nomic-embed-text | Ollama embedding model, used when `EMBEDDER_PROVIDER=ollama` |
 
 ## Performance Tuning
 

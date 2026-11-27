@@ -232,6 +232,7 @@ src/
 
 ├── embeddings/              # Embedding generation
 │   ├── EmbedderFactory.ts   # Factory
+│   ├── GeminiEmbedder.ts    # Gemini backend (default)
 │   ├── OllamaEmbedder.ts    # Ollama backend
 │   └── IEmbeddingService.ts # Interface
 

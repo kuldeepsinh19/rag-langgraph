@@ -286,7 +286,7 @@ retrieve → gradeDocuments ─┐
 
 ### 5. Document Processing
 - Recursive text splitting with configurable chunk size/overlap
-- Multi-format support: PDF, DOCX, DOC, XLSX
+- Multi-format support: PDF, DOCX, DOC, XLSX, TXT
 - Automatic vector embedding on ingestion
 - Metadata tracking: filename, chunk index, upload timestamp
 

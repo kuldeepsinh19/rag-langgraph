@@ -381,7 +381,7 @@ npm test           # unit tests (Vitest)
 ```
 Error: connect ECONNREFUSED 127.0.0.1:5432
 ```
-→ Run `docker-compose up` and wait 5-10s for PostgreSQL to be ready
+→ Run `docker-compose up -d`, then `npm run services:wait`, which polls PostgreSQL, Qdrant and Ollama until they answer (up to 60s)
 
 ### Ollama Model Not Found
 ```

@@ -36,6 +36,8 @@ npm run db:init
 docker exec -it rag-langgraph-ollama-1 ollama pull llama3.2
 ```
 
+Check the model is ready with `npm run ollama:validate`.
+
 ### 5. Set Environment Variables
 Copy the template and add your Gemini key (`.env.example` also lists the chunking and retrieval settings):
 ```bash

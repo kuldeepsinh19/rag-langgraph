@@ -436,6 +436,19 @@ CMD ["npm", "start"]
 - [ ] CORS configured
 - [ ] SSL/TLS enabled
 
+## Further documentation
+
+| File | What's in it |
+|------|--------------|
+| [QUICKSTART.md](QUICKSTART.md) | 60-second setup |
+| [START_EVERYTHING.md](START_EVERYTHING.md) | Starting the API and the frontend together |
+| [FRONTEND_GUIDE.md](FRONTEND_GUIDE.md) | Frontend setup and usage |
+| [SETUP_FIXED.md](SETUP_FIXED.md) | Setup including the fixes from the engineering review |
+| [PROJECT_DEEP_DIVE.md](PROJECT_DEEP_DIVE.md) | The whole project explained in one place |
+| [PROJECT_EXPLANATION_GUIDE.md](PROJECT_EXPLANATION_GUIDE.md) | How the current implementation works |
+| [SENIOR_ENGINEERING_REVIEW.md](SENIOR_ENGINEERING_REVIEW.md) | Engineering review and its findings |
+| [plan.md](plan.md) | The phased build plan |
+
 ## License
 
 MIT
